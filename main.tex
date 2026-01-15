@@ -1,0 +1,65 @@
+\documentclass[11pt,twoside,openany]{book}
+
+% Layout and fonts
+\input{tex/layout}
+
+% Sloka environment and helper macros
+\input{tex/sloka-macros}
+
+\begin{document}
+
+\frontmatter
+
+\input{frontmatter/titlepage}
+\input{frontmatter/copyright}
+
+
+\input{frontmatter/acknowledgments}
+
+\hbox{}\newpage
+
+\renewcommand{\contentsname}{Contents}
+{\small
+\tableofcontents
+}
+% Forza pagina bianca e nuova numerazione romana dispari per il Preface
+\clearpage
+\pagestyle{plain} % solo numero in basso
+\null
+\newpage
+
+
+\input{frontmatter/preface}
+
+\mainmatter
+
+\include{chapters/isa}
+
+\pagestyle{plain}   % solo numero di pagina in basso, niente “INDICE”
+% pagina bianca per portare il cap.1 su pari
+\hbox{}\newpage
+
+
+\include{chapters/isa-001}
+\include{chapters/isa-002}
+\include{chapters/isa-003}
+\include{chapters/isa-004}
+\include{chapters/isa-005}
+\include{chapters/isa-006}
+\include{chapters/isa-007}
+\include{chapters/isa-008}
+\include{chapters/isa-009}
+\include{chapters/isa-010}
+\include{chapters/isa-011}
+\include{chapters/isa-012}
+\include{chapters/isa-013}
+\include{chapters/isa-014}
+\include{chapters/isa-015}
+\include{chapters/isa-016}
+\include{chapters/isa-017}
+\include{chapters/isa-018}
+\backmatter
+
+\input{backmatter/epilogue}
+
+\end{document}
