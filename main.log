@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.1.1)  15 JAN 2026 20:05
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.1.1)  16 JAN 2026 20:42
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1156,43 +1156,30 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman
 \openout2 = `chapters/isa-008.aux'.
 
 
-(chapters/isa-008.tex
-Overfull \hbox (70.82014pt too wide) in paragraph at lines 39--39
- [] 
- []
-
-[18
+(chapters/isa-008.tex [18
 
 
 
 
-]) [19
+] [19
+
+]) [20] [21
+
+
 
 ]
 \openout2 = `chapters/isa-009.aux'.
 
- (chapters/isa-009.tex [20
+ (chapters/isa-009.tex [22
 
 
-
-
-]) [21
+]) [23
 
 ]
 \openout2 = `chapters/isa-010.aux'.
 
- (chapters/isa-010.tex [22
 
-
-
-
-])
-[23
-
-]
-\openout2 = `chapters/isa-011.aux'.
-
- (chapters/isa-011.tex [24
+(chapters/isa-010.tex [24
 
 
 
@@ -1200,9 +1187,9 @@ Overfull \hbox (70.82014pt too wide) in paragraph at lines 39--39
 ]) [25
 
 ]
-\openout2 = `chapters/isa-012.aux'.
+\openout2 = `chapters/isa-011.aux'.
 
- (chapters/isa-012.tex [26
+ (chapters/isa-011.tex [26
 
 
 
@@ -1210,10 +1197,10 @@ Overfull \hbox (70.82014pt too wide) in paragraph at lines 39--39
 ]) [27
 
 ]
-\openout2 = `chapters/isa-013.aux'.
+\openout2 = `chapters/isa-012.aux'.
 
 
-(chapters/isa-013.tex [28
+(chapters/isa-012.tex [28
 
 
 
@@ -1221,9 +1208,9 @@ Overfull \hbox (70.82014pt too wide) in paragraph at lines 39--39
 ]) [29
 
 ]
-\openout2 = `chapters/isa-014.aux'.
+\openout2 = `chapters/isa-013.aux'.
 
- (chapters/isa-014.tex [30
+ (chapters/isa-013.tex [30
 
 
 
@@ -1231,10 +1218,10 @@ Overfull \hbox (70.82014pt too wide) in paragraph at lines 39--39
 ]) [31
 
 ]
-\openout2 = `chapters/isa-015.aux'.
+\openout2 = `chapters/isa-014.aux'.
 
 
-(chapters/isa-015.tex [32
+(chapters/isa-014.tex [32
 
 
 
@@ -1242,14 +1229,9 @@ Overfull \hbox (70.82014pt too wide) in paragraph at lines 39--39
 ]) [33
 
 ]
-\openout2 = `chapters/isa-016.aux'.
+\openout2 = `chapters/isa-015.aux'.
 
- (chapters/isa-016.tex
-Overfull \hbox (77.25377pt too wide) in paragraph at lines 38--38
- [] 
- []
-
-[34
+ (chapters/isa-015.tex [34
 
 
 
@@ -1257,9 +1239,15 @@ Overfull \hbox (77.25377pt too wide) in paragraph at lines 38--38
 ]) [35
 
 ]
-\openout2 = `chapters/isa-017.aux'.
+\openout2 = `chapters/isa-016.aux'.
 
- (chapters/isa-017.tex [36
+
+(chapters/isa-016.tex
+Overfull \hbox (77.25377pt too wide) in paragraph at lines 38--38
+ [] 
+ []
+
+[36
 
 
 
@@ -1267,17 +1255,27 @@ Overfull \hbox (77.25377pt too wide) in paragraph at lines 38--38
 ]) [37
 
 ]
+\openout2 = `chapters/isa-017.aux'.
+
+ (chapters/isa-017.tex [38
+
+
+
+
+]) [39
+
+]
 \openout2 = `chapters/isa-018.aux'.
 
- (chapters/isa-018.tex [38
+ (chapters/isa-018.tex [40
 
 
 
 
 ])
-[39
+[41
 
-] (backmatter/epilogue.tex) [40
+] (backmatter/epilogue.tex) [42
 
 
 
@@ -1299,12 +1297,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 18966 strings out of 402987
- 428890 string characters out of 5448732
+ 18976 strings out of 402987
+ 429202 string characters out of 5448732
  884931 words of memory out of 5000000
- 47224 multiletter control sequences out of 15000+600000
- 628898 words of font info for 76 fonts, out of 8000000 for 9000
+ 47232 multiletter control sequences out of 15000+600000
+ 628914 words of font info for 78 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  107i,6n,110p,1003b,392s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (48 pages).
+Output written on main.pdf (50 pages).

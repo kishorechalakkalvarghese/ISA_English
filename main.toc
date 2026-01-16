@@ -9,14 +9,14 @@
 \contentsline {chapter}{Īśā Upaniṣad – Śloka 6}{14}{}%
 \contentsline {chapter}{Īśā Upaniṣad – Śloka 7}{16}{}%
 \contentsline {chapter}{Īśā Upaniṣad – Śloka 8}{18}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 9}{20}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 10}{22}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 11}{24}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 12}{26}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 13}{28}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 14}{30}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 15}{32}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 16}{34}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 17}{36}{}%
-\contentsline {chapter}{Īśā Upaniṣad – Śloka 18}{38}{}%
-\contentsline {chapter}{Epilogue}{40}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 9}{22}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 10}{24}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 11}{26}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 12}{28}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 13}{30}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 14}{32}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 15}{34}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 16}{36}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 17}{38}{}%
+\contentsline {chapter}{Īśā Upaniṣad – Śloka 18}{40}{}%
+\contentsline {chapter}{Epilogue}{42}{}%
